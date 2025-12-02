@@ -1,0 +1,46 @@
+baseURL = 'https://reasoninginprogress.com/'
+languageCode = 'it'
+title = 'Reasoning in Progress'
+theme = 'nostyleplease'
+
+[module]
+  [module.hugoVersion]
+    extended = true
+    min      = "0.41.0"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.parser]
+      [markup.goldmark.parser.attribute]
+        block = true
+        title = true
+
+  [markup.highlight]
+    anchorLineNos      = false
+    codeFences         = true
+    guessSyntax        = false
+    hl_inline          = false
+    lineAnchors        = ''
+    lineNoStart        = 1
+    lineNos            = false
+    lineNumbersInTable = true
+    noClasses          = true
+    noHl               = false
+    style              = 'rrt'
+    tabWidth           = 4
+
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel   = 3
+    ordered    = false
+
+[params]
+  github = "reasoninginprogress-blog" 
+  email = "reasoninginprogress2025@gmail.com"
+
+  [params.theme_config]
+    appearance        = "dark" # ["light", "auto"]
+    back_home_text    = "cd .."
+    date_format       = "2006-01-02" # i.e: YYYY/mm/dd
+    isListGroupByDate = true
+    isShowFooter      = true
