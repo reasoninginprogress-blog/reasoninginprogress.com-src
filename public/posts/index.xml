@@ -2,31 +2,24 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts on Reasoning in Progress</title>
-    <link>http://localhost:1313/posts/</link>
+    <link>https://reasoninginprogress.com/posts/</link>
     <description>Recent content in Posts on Reasoning in Progress</description>
     <generator>Hugo</generator>
     <language>it</language>
     <lastBuildDate>Sun, 30 Nov 2025 00:00:00 +0800</lastBuildDate>
-    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://reasoninginprogress.com/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>About</title>
-      <link>http://localhost:1313/posts/about/</link>
+      <link>https://reasoninginprogress.com/posts/about/</link>
       <pubDate>Sun, 30 Nov 2025 00:00:00 +0800</pubDate>
-      <guid>http://localhost:1313/posts/about/</guid>
-      <description>&lt;h2 id=&#34;about-this-site&#34;&gt;About this site&lt;/h2&gt;&#xA;&lt;p&gt;This site was generated starting from &lt;strong&gt;hugo-theme-nostyleplease&lt;/strong&gt; codebase&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/hanwenguo/hugo-theme-nostyleplease&#34;&gt;Reference Theme GitHub Repository&lt;/a&gt; - check it out!&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/reasoninginprogress-blog&#34;&gt;ReasoningInProgress-blog GitHub Repository&lt;/a&gt; - &lt;strong&gt;coming soon.&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;about-the-author&#34;&gt;About the author&lt;/h2&gt;&#xA;&lt;p&gt;Chech the &lt;a href=&#34;../whoami&#34;&gt;whoami&lt;/a&gt; page.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Coming soon.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;&#xA;&lt;hr&gt;&#xA;&lt;ol&gt;&#xA;&lt;li id=&#34;fn:1&#34;&gt;&#xA;&lt;p&gt;Based on commit: &lt;code&gt;cfbfe4e8ed13ba6256c9ea076690dba30dd8765b&lt;/code&gt;&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Sample document for tests</title>
-      <link>http://localhost:1313/posts/sample_document_for_tests/</link>
-      <pubDate>Sun, 30 Nov 2025 00:00:00 +0800</pubDate>
-      <guid>http://localhost:1313/posts/sample_document_for_tests/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;Questo è il primo tentativo di scrittura del blog.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;pagina-sample&#34; data-content=&#34;Blocco di testo particolare&#34;&gt;Pagina sample&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;.&lt;/h2&gt;&#xA;&lt;p&gt;here we are.&lt;/p&gt;&#xA;&lt;p&gt;Un po&amp;rsquo; di mate:&lt;/p&gt;&#xA;&lt;p&gt;$$&#xA;R_{\mu \nu} - {1 \over 2}g_{\mu \nu},R + g_{\mu \nu} \Lambda&#xA;= {8 \pi G \over c^4} T_{\mu \nu}&#xA;$$&lt;/p&gt;&#xA;&lt;hr data-content=&#34;footnotes&#34;&gt;&#xA;&lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;&#xA;&lt;hr&gt;&#xA;&lt;ol&gt;&#xA;&lt;li id=&#34;fn:1&#34;&gt;&#xA;&lt;p&gt;Sto ancora capendo come funziona.&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/div&gt;</description>
+      <guid>https://reasoninginprogress.com/posts/about/</guid>
+      <description>&lt;h2 id=&#34;about-this-site&#34;&gt;About this site&lt;/h2&gt;&#xA;&lt;p&gt;This site was generated starting from &lt;strong&gt;hugo-theme-nostyleplease&lt;/strong&gt; codebase&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/hanwenguo/hugo-theme-nostyleplease&#34;&gt;Reference Theme GitHub Repository&lt;/a&gt; - check it out!&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/reasoninginprogress-blog/reasoninginprogress.com-src#&#34;&gt;ReasoningInProgress-blog GitHub Repository&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;about-the-author&#34;&gt;About the author&lt;/h2&gt;&#xA;&lt;p&gt;Chech the &lt;a href=&#34;../whoami&#34;&gt;whoami&lt;/a&gt; page.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;&#xA;&lt;hr&gt;&#xA;&lt;ol&gt;&#xA;&lt;li id=&#34;fn:1&#34;&gt;&#xA;&lt;p&gt;Based on commit: &lt;code&gt;cfbfe4e8ed13ba6256c9ea076690dba30dd8765b&lt;/code&gt;&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/div&gt;</description>
     </item>
     <item>
       <title>whoami</title>
-      <link>http://localhost:1313/posts/whoami/</link>
+      <link>https://reasoninginprogress.com/posts/whoami/</link>
       <pubDate>Sun, 30 Nov 2025 00:00:00 +0800</pubDate>
-      <guid>http://localhost:1313/posts/whoami/</guid>
+      <guid>https://reasoninginprogress.com/posts/whoami/</guid>
       <description>&lt;p&gt;E&amp;rsquo; da qualche tempo (diciamo anche più di qualche tempo; siamo ormai a più di un anno) che mi passa per la testa l&amp;rsquo;idea di aprire un blog in cui esprimere&#xA;ciò che mi passa per la testa. Per un motivo o per un altro ho sempre rimandato; ma  di questo argomento scriverò prossimamente.&lt;/p&gt;&#xA;&lt;p&gt;Recentemente, ho approfondito alcuni video di &lt;code&gt;Esadecimale&lt;/code&gt;, uno dei canali più originali e controcorrente nel panorama informatico di Youtube Italia.&#xA;Quello che ha risvegliato in me la voglia di di mettere &lt;em&gt;pixel su schermo&lt;/em&gt; quello che ho in testa è stato questo video in particolare&amp;hellip;&lt;/p&gt;</description>
     </item>
   </channel>

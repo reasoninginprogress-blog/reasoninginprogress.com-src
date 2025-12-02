@@ -9,13 +9,11 @@ draft: false
 
 This site was generated starting from **hugo-theme-nostyleplease** codebase[^1]:
 - [Reference Theme GitHub Repository](https://github.com/hanwenguo/hugo-theme-nostyleplease) - check it out!
-- [ReasoningInProgress-blog GitHub Repository](https://github.com/reasoninginprogress-blog) - **coming soon.**
+- [ReasoningInProgress-blog GitHub Repository](https://github.com/reasoninginprogress-blog/reasoninginprogress.com-src#)
 
 ## About the author
 
 Chech the [whoami](../whoami) page.
-
-**Coming soon.**
 
 --- 
 

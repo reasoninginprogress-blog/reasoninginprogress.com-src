@@ -2,23 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/posts/about/</loc>
+    <loc>https://reasoninginprogress.com/posts/about/</loc>
     <lastmod>2025-11-30T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>https://reasoninginprogress.com/posts/</loc>
     <lastmod>2025-11-30T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/sample_document_for_tests/</loc>
+    <loc>https://reasoninginprogress.com/posts/whoami/</loc>
     <lastmod>2025-11-30T00:00:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/whoami/</loc>
-    <lastmod>2025-11-30T00:00:00+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://reasoninginprogress.com/</loc>
     <lastmod>2022-08-25T21:30:04+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://reasoninginprogress.com/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://reasoninginprogress.com/tags/</loc>
   </url>
 </urlset>
